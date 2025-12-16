@@ -21,7 +21,7 @@ A modern logistics platform built with Laravel featuring a responsive landing pa
 
 - **Backend**: Laravel 11
 - **Frontend**: Tailwind CSS, Blade Templates
-- **Database**: SQLite
+- **Database**: mysql
 - **File Storage**: Laravel Storage (Public Disk)
 
 ## Installation
@@ -121,7 +121,7 @@ A modern logistics platform built with Laravel featuring a responsive landing pa
 
 1. **Landing Page**: Visit `/` to see the logistics platform homepage
 2. **Submit Lead**: Fill out the contact form to create a new lead
-3. **Manage Leads**: Visit `/leads` to view and manage all submissions
+3. **Manage Leads**: Visit `/leads` to view and manage all submissions or dashboard
 4. **File Uploads**: Attachments are stored in `storage/app/public/attachments/`
 
 ## Configuration
